@@ -1,0 +1,59 @@
+<p>This is a paragraph.</p>
+<a href="https://example.com">This is a link</a>
+<img src="cat.jpg" alt="A cute cat" />
+<strong>Bold text</strong>
+<em>Italic text</em>
+
+
+
+element.style {
+    width: 869px;
+    height: 483.618px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+canvas {
+    margin: 0 auto;
+}
+* {
+    box-sizing: border-box;
+}
+canvas[Attributes Style] {
+    aspect-ratio: auto 869 / 483;
+    aspect-ratio: auto 869 / 483;
+}
+user agent stylesheet
+canvas {
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+style attribute {
+    display: flex
+;
+    flex-grow: 1;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: hidden;
+    color: rgb(51, 51, 51);
+    padding: 0.75rem;
+}
+style attribute {
+    background-color: rgb(255, 255, 255);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    font-family: "Open Sans";
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: "Source Sans Pro";
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+<style>
+@media (min-width: 580px) {
+    html {
+        font-size: 87.5%;
+    }
+}
